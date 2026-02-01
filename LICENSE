@@ -1,0 +1,16 @@
+
+---
+
+## 4️⃣ Build & upload to Flathub
+
+If you want to **upload to Flathub**, here’s the general workflow:
+
+1. **Create a GitHub repo** with all your files (featherpdf/, data/, flatpak/)
+2. **Set up Flathub manifest** pointing to your GitHub repo
+3. **Submit your app** via [Flathub submission](https://github.com/flathub/flathub/wiki/App-Submission)
+
+For testing locally before upload:
+
+```bash
+flatpak-builder --force-clean build-dir flatpak/io.github.ragu.FeatherPDF.yml --install-deps-from=flathub
+flatpak-builder --run build-dir flatpak/io.github.ragu.FeatherPDF.yml featherpdf
